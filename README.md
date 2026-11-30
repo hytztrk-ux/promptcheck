@@ -268,3 +268,7 @@ Bug reports and pull requests are welcome, in English or Turkish. See
 ## License
 
 [MIT](LICENSE) © The promptcheck contributors
+
+---
+
+<p align="center"><sub>Built and maintained at <a href="https://nexnexus.com">NEXNEXUS</a>.</sub></p>

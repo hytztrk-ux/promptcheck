@@ -281,3 +281,7 @@ karşılanır. Bkz. [CONTRIBUTING.md](CONTRIBUTING.md).
 ## Lisans
 
 [MIT](LICENSE) © The promptcheck contributors
+
+---
+
+<p align="center"><sub><a href="https://nexnexus.com">NEXNEXUS</a> bünyesinde geliştirilip sürdürülüyor.</sub></p>
