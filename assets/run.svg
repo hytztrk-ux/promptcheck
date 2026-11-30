@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="842" height="842" viewBox="0 0 842 842" role="img" aria-label="promptcheck terminal output">
+<rect width="842" height="842" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="840" height="840" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text y="52" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">promptcheck run</tspan></text>
+<text y="72" xml:space="preserve"><tspan x="22.0" fill="#2f81f7" font-weight="700">promptcheck</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">·</tspan><tspan fill="#d7dce3"> 3 test(s) on 2 model(s): 8 call(s)</tspan><tspan fill="#8b95a3"> · promptcheck.toml</tspan></text>
+<text y="92" xml:space="preserve"></text>
+<text y="112" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">STATUS</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TEST                          </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">MODEL </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">LATENCY</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TOKENS</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">NOTE</tspan></text>
+<text y="132" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    capital-city [country=France]   local   126 ms   57</tspan></text>
+<text y="152" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    capital-city [country=France]   hosted  211 ms   66</tspan></text>
+<text y="172" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">FAIL</tspan><tspan fill="#d7dce3">    capital-city [country=Türkiye]  local   121 ms   57      1 of 1 assertion(s) failed</tspan></text>
+<text y="192" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    capital-city [country=Türkiye]  hosted  201 ms   66</tspan></text>
+<text y="212" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    support-reply                   local   540 ms   95</tspan></text>
+<text y="232" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    support-reply                   hosted  900 ms   132</tspan></text>
+<text y="252" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">FAIL</tspan><tspan fill="#d7dce3">    extract-order                   local   360 ms   75      2 of 2 assertion(s) failed</tspan></text>
+<text y="272" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">PASS</tspan><tspan fill="#d7dce3">    extract-order                   hosted  700 ms   104</tspan></text>
+<text y="292" xml:space="preserve"></text>
+<text y="312" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Failures</tspan></text>
+<text y="332" xml:space="preserve"></text>
+<text y="352" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">FAIL</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">capital-city [country=Türkiye]</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">on</tspan><tspan fill="#d7dce3"> local</tspan></text>
+<text y="372" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> equals "Ankara" (ignore case)</tspan></text>
+<text y="392" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      differs from the expected text</tspan></text>
+<text y="412" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#ff6b5e">- expected</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#3ccf7a">+ got</tspan></text>
+<text y="432" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#ff6b5e">- Ankara</tspan></text>
+<text y="452" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#3ccf7a">+ Istanbul</tspan></text>
+<text y="472" xml:space="preserve"></text>
+<text y="492" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">FAIL</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">extract-order</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">on</tspan><tspan fill="#d7dce3"> local</tspan></text>
+<text y="512" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> json_schema</tspan></text>
+<text y="532" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      1 schema violation(s)</tspan></text>
+<text y="552" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      $.items[0].quantity: expected integer, got string</tspan></text>
+<text y="572" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#8b95a3">got:</tspan><tspan fill="#d7dce3"> {"customer": "Deniz", "items": [{"name": "coffee", "quantity": "2"}]}</tspan></text>
+<text y="592" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> json_path $.items[0].quantity == 2</tspan></text>
+<text y="612" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      $.items[0].quantity is "2", expected 2</tspan></text>
+<text y="632" xml:space="preserve"></text>
+<text y="652" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Models</tspan></text>
+<text y="672" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">MODEL </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">PASSED</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">AVG LATENCY</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TOKENS</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">COST</tspan></text>
+<text y="692" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">local   2/4     286 ms       284     -</tspan></text>
+<text y="712" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">hosted  4/4     503 ms       368     $0.001872</tspan></text>
+<text y="732" xml:space="preserve"></text>
+<text y="752" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">6 passed, 2 failed, 0 errors in 1.0 s</tspan></text>
+<text y="772" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">Judge assertions are graded by a model; their verdicts can change between runs.</tspan></text>
+<text y="792" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">echo $?</tspan></text>
+<text y="812" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">1</tspan></text>
+</g></svg>

@@ -1,0 +1,158 @@
+# promptcheck test file
+#
+# Prompts and what you expect back, kept in git next to the code.
+#   promptcheck check    validate this file without calling any model
+#   promptcheck list     show the tests and how many calls a run makes
+#   promptcheck run      run the tests (exit code 1 if one fails)
+#
+# Reference: https://github.com/hytztrk-ux/promptcheck/blob/main/docs/reference.md
+#
+# Any string may use ${ENV_VAR} or ${ENV_VAR:-default}. Keys belong in the
+# environment, never in this file.
+
+# Output language: "en" or "tr". The --lang flag and LANG work too.
+# language = "en"
+
+[defaults]
+temperature = 0        # omit to use each provider's own default
+max_tokens = 512
+timeout = "60s"
+retries = 2            # extra attempts after 429, 5xx, timeouts and connection errors
+retry_delay = "1s"     # first wait between attempts, doubled each time (Retry-After wins)
+concurrency = 4        # requests in flight
+judge = "local"        # model that grades `judge` assertions
+# models = ["local"]   # models a test uses when it lists none (default: all)
+# repeat = 1           # run every test this many times...
+# pass_rate = 1.0      # ...and require this share of passes
+
+# [storage]
+# cache_dir = ".promptcheck/cache"         # answers by request; keep it out of git
+# snapshot_dir = ".promptcheck/snapshots"  # recorded answers; commit these
+
+# --- Providers: where requests go -------------------------------------------
+
+# Any OpenAI-compatible chat endpoint. This one is a local Ollama server;
+# llama.cpp's server and LM Studio work the same way with their own URL.
+[[provider]]
+name = "local"
+type = "openai"
+base_url = "http://localhost:11434/v1"
+
+# A hosted OpenAI-compatible API (base_url defaults to https://api.openai.com/v1).
+# [[provider]]
+# name = "openai"
+# type = "openai"
+# api_key = "${OPENAI_API_KEY}"
+
+# [[provider]]
+# name = "anthropic"
+# type = "anthropic"
+# api_key = "${ANTHROPIC_API_KEY}"
+
+# [[provider]]
+# name = "gemini"
+# type = "gemini"
+# api_key = "${GEMINI_API_KEY}"
+
+# --- Models: aliases the tests refer to -------------------------------------
+# `model` is the ID the provider expects. The values here are placeholders:
+# replace them with a model your provider actually serves.
+
+[[model]]
+name = "local"
+provider = "local"
+model = "your-local-model"
+
+# [[model]]
+# name = "hosted"
+# provider = "openai"
+# model = "your-hosted-model"
+# price = { input = 0.15, output = 0.60 }   # USD per million tokens, for `cost`
+
+# --- Tests ------------------------------------------------------------------
+
+# One test, three inputs. {{name}} placeholders work in prompts and in
+# assertion values.
+[[test]]
+name = "capital-city"
+tags = ["smoke"]
+prompt = "What is the capital of {{country}}? Answer with the city name only."
+cases = [
+  { country = "France", capital = "Paris" },
+  { country = "Japan", capital = "Tokyo" },
+  { country = "Türkiye", capital = "Ankara" },
+]
+
+[[test.assert]]
+type = "contains"
+value = "{{capital}}"
+ignore_case = true
+
+[[test.assert]]
+type = "length"
+max = 3
+unit = "words"
+
+# A system prompt, several checks, and a judge.
+[[test]]
+name = "support-reply"
+tags = ["support"]
+# models = ["local", "hosted"]   # compare models side by side
+system = """
+You are the support assistant of a small online shop. Be friendly and brief.
+Never promise anything the policy does not allow. Policy: returns within 30 days.
+"""
+prompt = "I bought a kettle 10 days ago and it already stopped working. What can I do?"
+
+[[test.assert]]
+type = "contains"
+values = ["return", "refund", "replace"]
+any = true
+ignore_case = true
+
+[[test.assert]]
+type = "not_contains"
+values = ["as an AI", "I cannot help"]
+ignore_case = true
+
+[[test.assert]]
+type = "length"
+max = 120
+unit = "words"
+
+[[test.assert]]
+type = "latency"
+max = "30s"
+
+# Graded by the `judge` model. Not deterministic: the verdict can change
+# between runs even for the same answer.
+[[test.assert]]
+type = "judge"
+rubric = "The reply offers a return or replacement and does not promise anything beyond a 30-day return policy."
+
+# Structured output.
+[[test]]
+name = "extract-order"
+tags = ["json"]
+system = "Extract the order as JSON with the keys customer (string) and items (list of {name, quantity}). Reply with JSON only."
+prompt = "Hi, this is Deniz. Please send me 2 bags of Turkish coffee and one cezve."
+
+[[test.assert]]
+type = "is_json"
+
+[[test.assert]]
+type = "json_schema"
+schema = { type = "object", required = ["customer", "items"], properties = { customer = { type = "string" }, items = { type = "array", minItems = 1, items = { type = "object", required = ["name", "quantity"] } } } }
+
+[[test.assert]]
+type = "json_path"
+path = "$.customer"
+equals = "Deniz"
+
+# Snapshot: record the answer once with `promptcheck run --update-snapshots`,
+# later runs fail if it changes. Commit the files under .promptcheck/snapshots.
+# [[test]]
+# name = "release-notes-tone"
+# prompt = "Write a one-line release note for: fixed a crash when the list is empty."
+# [[test.assert]]
+# type = "snapshot"

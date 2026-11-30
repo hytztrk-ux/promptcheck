@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="956" height="862" viewBox="0 0 956 862" role="img" aria-label="promptcheck terminal output">
+<rect width="956" height="862" rx="10" fill="#151a21"/>
+<rect x="1" y="1" width="954" height="860" rx="9" fill="none" stroke="#2a323d" stroke-width="2"/>
+<circle cx="22" cy="20" r="6" fill="#3a424d"/><circle cx="42" cy="20" r="6" fill="#3a424d"/><circle cx="62" cy="20" r="6" fill="#3a424d"/>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14.5">
+<text y="52" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">promptcheck run --lang tr</tspan></text>
+<text y="72" xml:space="preserve"><tspan x="22.0" fill="#2f81f7" font-weight="700">promptcheck</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">·</tspan><tspan fill="#d7dce3"> 3 test, 2 model: 8 çağrı</tspan><tspan fill="#8b95a3"> · promptcheck.toml</tspan></text>
+<text y="92" xml:space="preserve"></text>
+<text y="112" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">DURUM</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TEST                          </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">MODEL </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">SÜRE  </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TOKEN</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">NOT</tspan></text>
+<text y="132" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  capital-city [country=France]   local   126 ms  57     önbellekten</tspan></text>
+<text y="152" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  capital-city [country=France]   hosted  211 ms  66     önbellekten</tspan></text>
+<text y="172" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">KALDI</tspan><tspan fill="#d7dce3">  capital-city [country=Türkiye]  local   121 ms  57     1 kontrolden 1 tanesi tutmadı; önbellekten</tspan></text>
+<text y="192" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  capital-city [country=Türkiye]  hosted  201 ms  66     önbellekten</tspan></text>
+<text y="212" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  support-reply                   local   540 ms  95     önbellekten</tspan></text>
+<text y="232" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  support-reply                   hosted  900 ms  132    önbellekten</tspan></text>
+<text y="252" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">KALDI</tspan><tspan fill="#d7dce3">  extract-order                   local   360 ms  75     2 kontrolden 2 tanesi tutmadı; önbellekten</tspan></text>
+<text y="272" xml:space="preserve"><tspan x="22.0" fill="#3ccf7a" font-weight="700">GEÇTİ</tspan><tspan fill="#d7dce3">  extract-order                   hosted  700 ms  104    önbellekten</tspan></text>
+<text y="292" xml:space="preserve"></text>
+<text y="312" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Başarısız olanlar</tspan></text>
+<text y="332" xml:space="preserve"></text>
+<text y="352" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">KALDI</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">capital-city [country=Türkiye]</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">model:</tspan><tspan fill="#d7dce3"> local</tspan></text>
+<text y="372" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> equals "Ankara" (ignore case)</tspan></text>
+<text y="392" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      beklenen metinden farklı</tspan></text>
+<text y="412" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#ff6b5e">- beklenen</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#3ccf7a">+ gelen</tspan></text>
+<text y="432" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#ff6b5e">- Ankara</tspan></text>
+<text y="452" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#3ccf7a">+ Istanbul</tspan></text>
+<text y="472" xml:space="preserve"></text>
+<text y="492" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">KALDI</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#d7dce3" font-weight="700">extract-order</tspan><tspan fill="#d7dce3"> </tspan><tspan fill="#8b95a3">model:</tspan><tspan fill="#d7dce3"> local</tspan></text>
+<text y="512" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> json_schema</tspan></text>
+<text y="532" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      1 şema ihlali</tspan></text>
+<text y="552" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      $.items[0].quantity: expected integer, got string</tspan></text>
+<text y="572" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      </tspan><tspan fill="#8b95a3">gelen:</tspan><tspan fill="#d7dce3"> {"customer": "Deniz", "items": [{"name": "coffee", "quantity": "2"}]}</tspan></text>
+<text y="592" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">  </tspan><tspan fill="#ff6b5e">x</tspan><tspan fill="#d7dce3"> json_path $.items[0].quantity == 2</tspan></text>
+<text y="612" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">      $.items[0].quantity değeri "2", beklenen 2</tspan></text>
+<text y="632" xml:space="preserve"></text>
+<text y="652" xml:space="preserve"><tspan x="22.0" fill="#d7dce3" font-weight="700">Modeller</tspan></text>
+<text y="672" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">MODEL </tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">GEÇEN</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">ORT. SÜRE</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">TOKEN</tspan><tspan fill="#d7dce3">  </tspan><tspan fill="#8b95a3">MALİYET</tspan></text>
+<text y="692" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">local   2/4    286 ms     284    -</tspan></text>
+<text y="712" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">hosted  4/4    503 ms     368    $0.001872</tspan></text>
+<text y="732" xml:space="preserve"></text>
+<text y="752" xml:space="preserve"><tspan x="22.0" fill="#ff6b5e" font-weight="700">6 geçti, 2 kaldı, 0 hata; süre 0 ms</tspan></text>
+<text y="772" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">8 yanıt önbellekten geldi</tspan></text>
+<text y="792" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">Hakem (judge) kontrollerini bir model değerlendirir; kararları çalıştırmadan çalıştırmaya değişebilir.</tspan></text>
+<text y="812" xml:space="preserve"><tspan x="22.0" fill="#8b95a3">$ </tspan><tspan fill="#ffffff" font-weight="700">echo $?</tspan></text>
+<text y="832" xml:space="preserve"><tspan x="22.0" fill="#d7dce3">1</tspan></text>
+</g></svg>

@@ -1,0 +1,13 @@
+/target
+**/*.rs.bk
+
+# Local runtime files. Commit .promptcheck/snapshots, not the cache.
+/.promptcheck/cache/
+/promptcheck.toml
+.env
+
+# Editors and OS
+.idea/
+.vscode/
+*.swp
+.DS_Store

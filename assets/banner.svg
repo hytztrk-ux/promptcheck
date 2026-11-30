@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
+  <title id="t">promptcheck</title>
+  <desc id="d">A test runner for prompts. One TOML file, several models, exit codes for CI.</desc>
+  <rect x="0" y="0" width="1200" height="300" rx="22" fill="#11161d"/>
+  <rect x="1.5" y="1.5" width="1197" height="297" rx="21" fill="none" stroke="#2a323d" stroke-width="3"/>
+
+  <g transform="translate(78 70)">
+    <circle cx="80" cy="80" r="80" fill="#2f81f7"/>
+    <path d="M50 46h60a14 14 0 0 1 14 14v38a14 14 0 0 1-14 14H74l-22 18v-18h-2a14 14 0 0 1-14-14V60a14 14 0 0 1 14-14z" fill="none" stroke="#ffffff" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M60 79l14 14 27-28" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="296" y="148" fill="#f1f4f8" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="76" font-weight="700" letter-spacing="-1.5">promptcheck</text>
+  <text x="300" y="196" fill="#a3adba" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26">A test runner for prompts.</text>
+  <text x="300" y="232" fill="#a3adba" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="26">One TOML file, several models, exit codes for CI.</text>
+
+  <g transform="translate(886 106)">
+    <rect x="0" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="30" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="60" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="90" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="120" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="150" y="0" width="22" height="22" rx="5" fill="#ff6b5e"/>
+    <rect x="180" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="210" y="0" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="0" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="30" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="60" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="90" y="30" width="22" height="22" rx="5" fill="#f0a92e"/>
+    <rect x="120" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="150" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="180" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="210" y="30" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="0" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="30" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="60" y="60" width="22" height="22" rx="5" fill="#ff6b5e"/>
+    <rect x="90" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="120" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="150" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="180" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+    <rect x="210" y="60" width="22" height="22" rx="5" fill="#3ccf7a"/>
+  </g>
+</svg>
